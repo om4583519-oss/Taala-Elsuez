@@ -1,0 +1,34 @@
+img{
+    width: 280px;
+    height: 280px;
+}
+.Szph{
+    width: 250px;
+    height: 220px;
+    margin-bottom: 50px;
+    margin-left: auto;
+}
+.Header{
+    background-color: rgb(36, 36, 188);
+    width: 100%;
+   height: 200px;
+    color: #ffffff;
+    text-align: center;
+}
+.Container{
+    background-color: rgb(36, 36, 188);
+    width: 100%;
+   height: 200px;
+    color: #ffffff;
+    text-align: center;
+}
+.Footer{
+    background-color: rgb(36, 36, 188);
+    width: 100%;
+   height: 200px;
+    color: #ffffff;
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
